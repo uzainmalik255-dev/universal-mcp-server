@@ -18,12 +18,12 @@ The primary goals are:
 
 The project follows these principles:
 
-1. Least privilege — every component receives only the permissions it needs.
-2. Secure defaults — potentially sensitive features remain disabled unless explicitly enabled.
-3. Defense in depth — multiple safeguards protect important operations.
-4. Explicit consent — sensitive actions require user authorization.
-5. Data minimization — collect and retain only necessary information.
-6. Transparency — security-related errors must be understandable without exposing secrets.
+1. Least privilege: Every component receives only the permissions it needs.
+2. Secure defaults: Potentially sensitive features remain disabled unless explicitly enabled.
+3. Defense in depth: Multiple safeguards protect important operations.
+4. Explicit consent: Sensitive actions require user authorization.
+5. Data minimization: Collect and retain only necessary information.
+6. Transparency: Security-related errors must be understandable without exposing secrets.
 
 3. API Key and Secret Protection
 
@@ -63,12 +63,12 @@ Every MCP tool must declare its required permissions.
 Proposed permission categories:
 
 Permission| Description
-provider_access| Access configured AI providers
-web_search| Perform approved web searches
-file_read| Read files in allowed directories
-file_write| Modify approved files
-code_analysis| Analyze source code
-automation| Perform explicitly approved automation
+"provider_access"| Access configured AI providers
+"web_search"| Perform approved web searches
+"file_read"| Read files in allowed directories
+"file_write"| Modify approved files
+"code_analysis"| Analyze source code
+"automation"| Perform explicitly approved automation
 
 A tool must not perform operations outside its declared permissions.
 
@@ -203,7 +203,7 @@ The initial security implementation will be considered acceptable when:
 - Sensitive operations require confirmation.
 - External inputs are validated.
 - Security tests pass.
-- Documentation matches the actual implementation.
+- Documentation matches the implementation.
 
 15. Pending Security Decisions
 
